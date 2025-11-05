@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Extracurricular Activities Platform
 
 A comprehensive web application for organizing and managing student extracurricular activities such as clubs, sports, and events. The platform tracks participation, manages event registrations, and provides updates on upcoming activities.
@@ -203,3 +204,6 @@ For support and questions, please contact the development team or create an issu
 - Multi-language support
 
 
+=======
+# Fedf-project
+>>>>>>> 1e3a7d21b2c41f99c82a6cacb2ee68c868814cbb
